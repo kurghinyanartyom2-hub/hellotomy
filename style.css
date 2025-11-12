@@ -1,0 +1,368 @@
+*{margin: 0;}
+.vay {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+.vayy {
+    color: red;
+}
+
+.heshta {
+    display: flex;
+
+}
+
+.d-flex {
+    display: flex;
+    align-items: center;
+}
+
+* {
+    margin: 0;
+}
+
+.heshta div {
+    margin: 10px;
+}
+
+.mecnkar img {
+    top: 100px;
+    width: 100%;
+}
+
+.nk {
+    width: 200px;
+    top: 0;
+}
+
+.nkarner {
+    display: flex;
+    justify-content: space-around;
+    width: 97%;
+    top: -83px;
+    position: relative;
+    font-size: 30px;
+}
+
+.nkar1 {
+    padding: 20px;
+    font-size: 116px;
+    display: flex;
+    transition: 1s;
+    top: -20px;
+    color: rgba(0, 0, 0, 0.911);
+    background: white;
+
+}
+
+.nkar1:hover {
+    background: red;
+}
+
+.nkar1:hover i {
+    color: #fff;
+
+}
+
+.hello:hover {
+    color: red;
+}
+
+.barevbarev:hover {
+    color: red;
+}
+
+.goodboy:hover {
+    color: red;
+}
+
+.boy:hover {
+    color: red;
+}
+
+.light:hover {
+    color: red;
+}
+
+.saturday:hover {
+    color: red;
+}
+
+.verevnerqev {
+    background: #fff;
+    position: sticky;
+    z-index: 10000000;
+    top: 0;
+    justify-content: space-between;
+    padding: 20px;
+    margin: 0 auto;
+}
+
+.norekanorek {
+    text-align: center;
+    padding-top: 55px;
+    position: relative;
+    top: -128px;
+    left: -30px;
+}
+
+.norekanorek p {
+    padding-top: 14px;
+    color: rgba(0, 0, 0, 0.336);
+    color: #767f86;
+}
+
+.warden {
+    font-size: 50px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.warden {
+    display: inline-block;
+    color: #50616c;
+    width: 80px;
+    height: 80px;
+    line-height: 80px;
+    background: #eef2f6;
+    border-radius: 50%;
+    position: relative;
+    left: 292px;
+    top: -43px;
+}
+
+.hastat h1 {
+    position: relative;
+    top: -700px;
+    left: 178px;
+    font-size: 60px;
+    color: white;
+    width: 80%;
+}
+
+.hastat p {
+    position: relative;
+    top: -698px;
+    left: 400px;
+    font-size: 60px;
+    color: white;
+}
+
+.warden1 {
+    position: relative;
+    left: 25px;
+    top: 2px;
+}
+
+.ekaa {
+    display: flex;
+    position: relative;
+    left: 70px;
+}
+
+.ekaa1 {
+    position: relative;
+    top: 1;
+    left: 1030px;
+}
+
+.ekaa2 {
+    position: relative;
+    top: 1;
+    left: 1050px;
+}
+
+.ekaa3 {
+    position: relative;
+    top: 1;
+    left: 1070px;
+}
+
+.ardzakurt1 {
+    position: relative;
+    top: -327px;
+    left: 200px;
+    font-size: 30px;
+    color: white;
+}
+
+.warden11 {
+    display: inline-block;
+    color: #50616c;
+    width: 80px;
+    height: 80px;
+    line-height: 80px;
+    background: #eef2f6;
+    border-radius: 50%;
+    position: relative;
+    font-size: 50px;
+    left: 685px;
+    top: -206px;
+
+}
+
+.warden12 {
+    position: relative;
+    left: 14px;
+    top: 2px;
+
+}
+
+.warden111 {
+    display: inline-block;
+    color: #50616c;
+    width: 80px;
+    height: 80px;
+    line-height: 80px;
+    background: #eef2f6;
+    border-radius: 50%;
+    position: relative;
+    font-size: 50px;
+    left: 1006px;
+    top: -364px;
+}
+
+.warden112 {
+    position: relative;
+    left: 14px;
+    top: 2px;
+}
+
+.faiglxavor :hover {
+    background: white;
+    transition: 1.5s;
+    color: red;
+}
+.hhhhhh{
+position:relative;
+top: -29px;
+left: 234px;
+}
+.vayaravay{
+width: 23%;
+position: relative;
+color: gray;
+left: 164px;
+top: -21px;
+}
+.hhhhhh
+    :hover{
+    color: black;
+    
+}
+.Youwant{
+    width: 23%;
+position: relative;
+left: 551px;
+top: -184px;
+color: gray;
+}
+.Choose{
+    position:relative;
+    top: -192px;
+    left: 614px;
+}
+.warden11:hover{
+    color: red;
+    background: white;
+    transition: 1s;
+}
+.Loremmmm{
+position:relative; 
+top: -351px;
+left: 931px;
+}
+.lorempisum{
+    width: 23%;
+position: relative;
+left: 919px;
+    top: -347px;
+color: gray;
+}
+.warden111:hover{
+    color: red;
+    background: white;
+    transition: 1s;
+}
+.gluxxone{
+    text-align: center;
+ position: relative;
+ top: -90px;
+}
+.gluxxdva{
+    text-align: center;
+    position:relative;
+    top: -70px;
+}
+.img{
+    justify-content: space-around;
+    display: flex;
+}
+.norekinorek1{
+    font-size: 25px;
+    position: relative;
+    top: 17px;
+    left: 153px;
+}
+.norekinorek2{
+    font-size: 25px;
+    position: relative;
+    top: -14px;
+    left: 579px;
+}
+.norekinorek3{
+    font-size: 25px;
+    position: relative;
+    top: -43px;
+    left: 1022px;
+}
+.img1{
+position: relative;
+left: 72px;
+top: 1px;
+}
+.img2{
+position: relative;
+left: -10px;
+}
+.img3{
+    position: relative;
+    left: -86px;
+}
+.dinozavr p{
+    position: relative;
+    top: -27px;
+    left: 160px;
+    background: blue;
+    width: 1.5%;
+    border-radius: 10px;
+    color: white;
+ padding: 15px;
+ line-height: 1px;
+ height: 1px;
+ 
+}
+.button button{
+    border-radius: 4px;
+    position: relative;
+    top: -754px;
+    left: 269px;
+    font-size: 20px;
+}
+.button1 button{
+    border-radius: 4px;
+    position: relative;
+    top: -781px;
+    left: 663px;
+    font-size: 20px;
+}
+.button2 button{
+    border-radius: 4px;
+    position: relative;
+    top: -809px;
+    left: 1009px;
+    font-size: 20px;
+}
